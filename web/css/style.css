@@ -1,0 +1,299 @@
+
+/* =====================================
+   STUDENT PROFILE MANAGEMENT SYSTEM
+   Theme: Pastel Baby Blue & Sky ☁️🦋
+   ===================================== */
+
+/* GENERAL SETTINGS */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+
+    background-image: url("../image/background.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.88);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(70, 130, 180, 0.18);
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #397ca8;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #4b91bd;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #5799bd;
+}
+
+/* NAVIGATION BAR */
+nav {
+    background-color: #b8dcf5;
+    padding: 15px;
+    border-radius: 18px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: #315f83;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    display: inline-block;
+    padding: 8px;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background-color: #75b5df;
+    border-radius: 10px;
+}
+
+/* FORM SECTION */
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #426f91;
+}
+
+/* INPUT FIELDS */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border: 1px solid #a8cfe8;
+    border-radius: 12px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #34495e;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #65a9d5;
+    box-shadow: 0 0 7px rgba(101, 169, 213, 0.35);
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* BUTTONS */
+button,
+input[type="submit"] {
+    background-color: #78b8df;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #4f99c9;
+    transform: translateY(-2px);
+}
+
+/* CLEAR BUTTON */
+.clear-btn {
+    background-color: #f3b7c9;
+}
+
+.clear-btn:hover {
+    background-color: #e995af;
+}
+
+/* EDIT BUTTON */
+.edit-btn {
+    background-color: #8cafe4;
+    color: white;
+    padding: 8px 13px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.edit-btn:hover {
+    background-color: #648dc9;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+    background-color: #ee8f9c;
+    color: white;
+    padding: 8px 13px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.delete-btn:hover {
+    background-color: #dc687b;
+}
+
+/* PROFILE CARD */
+.profile-card {
+    background-color: rgba(235, 247, 255, 0.95);
+    border: 1px solid #c2e1f5;
+    padding: 25px;
+    border-radius: 18px;
+    margin-top: 20px;
+    box-shadow: 0 4px 12px rgba(70, 130, 180, 0.10);
+}
+
+.profile-card p {
+    line-height: 1.8;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #acd3ed;
+    color: #315f83;
+    padding: 14px;
+    text-align: center;
+}
+
+td {
+    border: 1px solid #d9eaf5;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f0f8fd;
+}
+
+tr:hover {
+    background-color: #e2f2fc;
+}
+
+/* SEARCH SECTION */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+}
+
+/* MESSAGE */
+.success-message {
+    background-color: #dff5e8;
+    color: #347a54;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.error-message {
+    background-color: #ffe5e8;
+    color: #b94355;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* LINKS */
+a {
+    color: #478bb8;
+}
+
+a:hover {
+    color: #28658f;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #6389a5;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 18px;
+        margin: 10px auto;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 7px;
+    }
+}
